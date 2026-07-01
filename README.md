@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=FFFFFF&center=true&vCenter=true&width=900&lines=Grand+Winner+ModJam+2025;1.5M%2B+downloads+on+CurseForge;Personal+hiring+work+on+Minecraft+Bedrock+Marketplace;First+Iced+Fox+Studios+partner%3A+BisectHosting" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=FFFFFF&center=true&vCenter=true&width=900&lines=Grand+Winner+ModJam+2025;2.7M%2B+downloads+on+CurseForge;Personal+hiring+work+on+Minecraft+Bedrock+Marketplace;First+Iced+Fox+Studios+partner%3A+BisectHosting" />
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ Founder of **Iced Fox Studios** — **ModJam 2025 Grand Winner** with **2.7M+ do
 ## Highlights
 
 - **Grand Winner** — [ModJam 2025](https://mod.curseforge.com/minecraft-modjam/?utm_source=curseforge_web&utm_medium=banner&utm_campaign=mcmodjam-2025#tab-panel-4)
-- **1.5M+ downloads** — [CurseForge Projects](https://www.curseforge.com/members/iced_fox_studios/projects)
+- **2.7M+ downloads** — [CurseForge Projects](https://www.curseforge.com/members/iced_fox_studios/projects)
 - First Iced Fox Studios partner contract — [BisectHosting](https://bisecthosting.com/icedfox)
 - Professional experience in **Minecraft Bedrock Marketplace** work
 
