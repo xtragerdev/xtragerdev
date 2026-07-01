@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://www.icedfoxstudios.com/"><img src="https://img.shields.io/badge/Iced_Fox_Studios-Live-111827?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://mod.curseforge.com/minecraft-modjam/?utm_source=curseforge_web&utm_medium=banner&utm_campaign=mcmodjam-2025#tab-panel-4"><img src="https://img.shields.io/badge/ModJam-Grand_Winner_2025-f59e0b?style=for-the-badge"></a>
-  <a href="https://www.curseforge.com/members/iced_fox_studios/projects"><img src="https://img.shields.io/badge/CurseForge-1.5M%2B_Downloads-f97316?style=for-the-badge"></a>
+  <a href="https://www.curseforge.com/members/iced_fox_studios/projects"><img src="https://img.shields.io/badge/CurseForge-2.7M%2B_Downloads-f97316?style=for-the-badge"></a>
   <a href="https://bisecthosting.com/icedfox"><img src="https://img.shields.io/badge/Partner-BisectHosting-2563eb?style=for-the-badge"></a>
 </p>
 
