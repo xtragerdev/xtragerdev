@@ -19,7 +19,7 @@
 ## About Me
 
 I’m a **Full-Stack Developer** focused on web products and the Minecraft ecosystem.  
-Founder of **Iced Fox Studios** — **ModJam 2025 Grand Winner** with **3M+ downloads** on CurseForge.
+Founder of **Iced Fox Studios** — **ModJam 2025 Grand Winner** with **6.6M+ downloads** on CurseForge.
 
 - Personal hiring work on the **Minecraft Bedrock Marketplace**
 - Platform architecture and development (PHP, JavaScript, MySQL, REST APIs)
@@ -38,7 +38,7 @@ Founder of **Iced Fox Studios** — **ModJam 2025 Grand Winner** with **3M+ down
 ## Highlights
 
 - **Grand Winner** — [ModJam 2025](https://mod.curseforge.com/minecraft-modjam/?utm_source=curseforge_web&utm_medium=banner&utm_campaign=mcmodjam-2025#tab-panel-4)
-- **3M+ downloads** — [CurseForge Projects](https://www.curseforge.com/members/iced_fox_studios/projects)
+- **6.6M+ downloads** — [CurseForge Projects](https://www.curseforge.com/members/iced_fox_studios/projects)
 - First Iced Fox Studios partner contract — [BisectHosting](https://bisecthosting.com/icedfox)
 - Professional experience in **Minecraft Bedrock Marketplace** work
 
